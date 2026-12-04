@@ -33,6 +33,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 - [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
 - [ad-video-skills](https://github.com/iart-ai/ad-video-skills) — Brand and performance ad creative: launch hype films, ad-creative variants, testimonials. *(3 skills)*
+- [launchry-cold-start](https://github.com/SnapSnap-LLC/awesome-gpt-6-2-sol-videos/tree/main/skills/launchry-cold-start) — Codex skill for turning one software feature into an editable demo film with an on-screen action and visible result. *(1 skill)*
 
 ## Data & explainer
 
