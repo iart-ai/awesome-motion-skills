@@ -60,6 +60,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 ## Business & workflow
 
 - [freelance-motion-skills](https://github.com/iart-ai/freelance-motion-skills) — The business side for motion freelancers & studios: briefs, pricing, revisions, delivery specs, brand motion systems. *(5 skills)*
+- [giky-b2b-explainer-motion](https://github.com/shisan12323/giky-api-visual-planner/tree/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-b2b-explainer-motion) — Turn narration beats into a short cutaway brief, supported video settings, an itemized quote, and editorial review cues in Gemini CLI. *(1 skill)*
 
 ## Collections
 
