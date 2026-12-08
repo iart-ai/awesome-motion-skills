@@ -13,6 +13,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 ## Contents
 
 - [Social & short-form video](#social--short-form-video)
+- [Video editing & overlays](#video-editing--overlays)
 - [Marketing & e-commerce](#marketing--e-commerce)
 - [Data & explainer](#data--explainer)
 - [Web & UI animation](#web--ui-animation)
@@ -29,15 +30,24 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 - [text-message-video-skills](https://github.com/iart-ai/text-message-video-skills) — Text-message / chat-thread story videos with typing indicators, paced bubble reveals, and sound cues. *(1 skill)*
 - [youtube-video-skills](https://github.com/iart-ai/youtube-video-skills) — Long-form and Shorts for podcasters & YouTubers: audiograms, chapter titles, retention edits. *(2 skills)*
 
+## Video editing & overlays
+
+- [b-roll-skills](https://github.com/iart-ai/b-roll-skills) — B-roll motion graphics for a talking-head recording: transcribes it, decides line by line when a graphic overlays or covers the speaker, renders with the original sound. *(1 skill)*
+- [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor by HeyGen: edit your own footage or create video with Claude Code or Codex, written in HTML and rendered to MP4.
+- [lower-thirds-skills](https://github.com/iart-ai/lower-thirds-skills) — Transparent lower thirds and stream overlays drawn in JavaScript, rendered to WebM with alpha (OBS) or ProRes 4444 (Premiere, Resolve, Final Cut). *(1 skill)*
+- [openmotion](https://github.com/nexu-io/openmotion) — Agentic video studio that turns a reference video into editable motion graphics with your brand kit; Motion.md guides for 22 agents.
+- [talking-head-skills](https://github.com/iart-ai/talking-head-skills) — Talking-head footage from photos and a voice (or your own recording), combined with narration and editable motion graphics. *(1 skill)*
+
 ## Marketing & e-commerce
 
-- [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
 - [ad-video-skills](https://github.com/iart-ai/ad-video-skills) — Brand and performance ad creative: launch hype films, ad-creative variants, testimonials. *(3 skills)*
+- [brag](https://github.com/latent-spaces/brag) — Turn the project you just built into a short, shareable launch video with one command.
+- [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
 
 ## Data & explainer
 
 - [data-animation-skills](https://github.com/iart-ai/data-animation-skills) — Frame-accurate animated charts, infographics, and presentation videos from a CSV — exact numbers, no hallucinated data. *(3 skills)*
-- [explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) — Educational explainers: whiteboard, isometric, diagram, and concept animation. *(5 skills)*
+- [explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) — Explainers: whiteboard, isometric, diagram, concept animation and year-in-review recaps. *(5 skills)*
 - [map-animation-skills](https://github.com/iart-ai/map-animation-skills) — Vox-style editorial map animation — routes, choropleths, animated borders and labels. *(1 skill)*
 
 ## Web & UI animation
@@ -51,6 +61,8 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 ## 3D, WebGL & generative
 
+- [generative-illustration-skills](https://github.com/iart-ai/generative-illustration-skills) — AI generates the illustration parts, code structures and animates them into concept-driven motion pieces. *(1 skill)*
+- [javascript-animation-skills](https://github.com/iart-ai/javascript-animation-skills) — Every frame drawn in JavaScript on a canvas with zero image assets, plus a code-synthesized soundtrack and an A/V sync check. *(2 skills)*
 - [webgl-animation-skills](https://github.com/iart-ai/webgl-animation-skills) — Three.js motion, GLSL shaders, and particle systems for 3D and generative visuals. *(3 skills)*
 
 ## Math & educational
@@ -63,7 +75,9 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 ## Collections
 
-- [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) — 50 skills across 14 installable packs, the open-source motion-graphics craft behind [iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome-motion-skills&utm_content=aggregator).
+- [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) — The hub for the 19 iArt packs: the core skills install in one line, the rest from its plugin marketplace. The open-source craft behind [iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome-motion-skills&utm_content=aggregator).
+- [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — A toolbox of 99 film styles made in code for Claude Code, each a style prompt plus a demo film.
+- [remotion-dev/skills](https://github.com/remotion-dev/skills) — The official Remotion agent skills for building videos in React.
 
 ## Contributing
 
