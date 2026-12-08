@@ -25,6 +25,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 ## Social & short-form video
 
+- [minecraft-style-video](https://github.com/yuzhang-zhong/minecraft-style-video) — Plans 9:16 voxel shorts with fixed pixel-grid proportions and renders local 3D animatics. *(1 skill)*
 - [tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) — Vertical 9:16 video that survives the swipe: hook→retention→loop grammar, word-timed captions, countdowns, lower thirds. *(4 skills)*
 - [text-message-video-skills](https://github.com/iart-ai/text-message-video-skills) — Text-message / chat-thread story videos with typing indicators, paced bubble reveals, and sound cues. *(1 skill)*
 - [youtube-video-skills](https://github.com/iart-ai/youtube-video-skills) — Long-form and Shorts for podcasters & YouTubers: audiograms, chapter titles, retention edits. *(2 skills)*
