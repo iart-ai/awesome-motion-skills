@@ -77,6 +77,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 - [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) — The hub for the 19 iArt packs: the core skills install in one line, the rest from its plugin marketplace. The open-source craft behind [iart.ai](https://iart.ai/?utm_source=github&utm_medium=readme&utm_campaign=awesome-motion-skills&utm_content=aggregator).
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — A toolbox of 99 film styles made in code for Claude Code, each a style prompt plus a demo film.
+- [montage-examples](https://github.com/goodnight000/montage-examples) — A directing skill for coding agents making films in Montage (trymontage.ai), a cloud video studio: take the brief, check stills before a full render, and answer the frame notes a person marks in the studio. *(1 skill)*
 - [remotion-dev/skills](https://github.com/remotion-dev/skills) — The official Remotion agent skills for building videos in React.
 
 ## Contributing
