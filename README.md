@@ -61,6 +61,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 ## 3D, WebGL & generative
 
+- [claymation](https://github.com/fournarin/claymation) — Stop-motion clay scenes, loops, web pages and small games in three.js from one sentence; renders its own frames headless so the agent checks each one. *(1 skill)*
 - [generative-illustration-skills](https://github.com/iart-ai/generative-illustration-skills) — AI generates the illustration parts, code structures and animates them into concept-driven motion pieces. *(1 skill)*
 - [javascript-animation-skills](https://github.com/iart-ai/javascript-animation-skills) — Every frame drawn in JavaScript on a canvas with zero image assets, plus a code-synthesized soundtrack and an A/V sync check. *(2 skills)*
 - [webgl-animation-skills](https://github.com/iart-ai/webgl-animation-skills) — Three.js motion, GLSL shaders, and particle systems for 3D and generative visuals. *(3 skills)*
