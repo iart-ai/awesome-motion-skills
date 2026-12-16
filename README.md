@@ -48,6 +48,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 - [data-animation-skills](https://github.com/iart-ai/data-animation-skills) — Frame-accurate animated charts, infographics, and presentation videos from a CSV — exact numbers, no hallucinated data. *(3 skills)*
 - [explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) — Explainers: whiteboard, isometric, diagram, concept animation, year-in-review recaps and launch videos from a repo. *(6 skills)*
+- [magic-hour-explainer-video](https://github.com/magichourhq/skills/tree/main/skills/magic-hour-explainer-video) — Turns a brief into a narrated explainer with an editable script, Magic Hour media generation and local or connected assembly. *(1 skill)*
 - [map-animation-skills](https://github.com/iart-ai/map-animation-skills) — Vox-style editorial map animation — routes, choropleths, animated borders and labels. *(1 skill)*
 
 ## Web & UI animation
