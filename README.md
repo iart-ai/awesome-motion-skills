@@ -43,6 +43,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 - [ad-video-skills](https://github.com/iart-ai/ad-video-skills) — Brand and performance ad creative: launch hype films, ad-creative variants, testimonials. *(3 skills)*
 - [brag](https://github.com/latent-spaces/brag) — Turn the project you just built into a short, shareable launch video with one command.
 - [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
+- [seedance-video](https://github.com/AceDataCloud/Skills/tree/main/skills/seedance-video) — Generates short product clips with text or first and last reference frames and retrieves results by task ID via the metered Ace Data Cloud API. *(1 skill)*
 
 ## Data & explainer
 
