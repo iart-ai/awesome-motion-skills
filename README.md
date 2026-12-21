@@ -42,6 +42,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 
 - [ad-video-skills](https://github.com/iart-ai/ad-video-skills) — Brand and performance ad creative: launch hype films, ad-creative variants, testimonials. *(3 skills)*
 - [brag](https://github.com/latent-spaces/brag) — Turn the project you just built into a short, shareable launch video with one command.
+- [claude-motion-mcp-starter](https://github.com/tengbot/claude-motion-mcp-starter) — Zero-auth remote MCP skill for planning 60fps SaaS launch storyboards, generating HTML/CSS/JS motion snippets, and exporting 1080p60 MP4 or transparent WebM (VP9 Alpha). *(1 skill)*
 - [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
 
 ## Data & explainer
