@@ -43,6 +43,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 - [ad-video-skills](https://github.com/iart-ai/ad-video-skills) — Brand and performance ad creative: launch hype films, ad-creative variants, testimonials. *(3 skills)*
 - [brag](https://github.com/latent-spaces/brag) — Turn the project you just built into a short, shareable launch video with one command.
 - [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
+- [yepmotion-motion-kit](https://github.com/0xlau/yepmotion-motion-kit) — Local-first product launch and brand motion templates for Codex, rendered as editable MP4 projects.
 
 ## Data & explainer
 
