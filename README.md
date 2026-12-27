@@ -41,6 +41,7 @@ This list is an **open aggregator** — motion/animation/video skills from anyon
 ## Marketing & e-commerce
 
 - [ad-video-skills](https://github.com/iart-ai/ad-video-skills) — Brand and performance ad creative: launch hype films, ad-creative variants, testimonials. *(3 skills)*
+- [awesome-video-skills](https://github.com/awesome-video-skills/awesome-video-skills) — Launch films, explainers, product demos and shorts drawn in HTML and JavaScript, rendered to MP4 with sound, with a checker that flags faults before you post. *(1 skill)*
 - [brag](https://github.com/latent-spaces/brag) — Turn the project you just built into a short, shareable launch video with one command.
 - [ecommerce-video-skills](https://github.com/iart-ai/ecommerce-video-skills) — Product demos, photo slideshows, and promo videos for sellers — from a product feed to a ready clip. *(3 skills)*
 
